@@ -1,10 +1,4 @@
 miniguia-estudos-notebooklm
-Guia e Documentação MDN para Tecnologias Web
-faça o trabalho
-
-Claro — já deixo o trabalho montado com base no tema que aparece nas imagens: Tecnologias Web / HTML Standard / MDN / W3C / W3Schools.
-
-Título
 Guia e Documentação MDN para Tecnologias Web.
 
 Contexto e objetivo
@@ -18,7 +12,7 @@ Foram selecionadas 4 fontes, como aparece no material da atividade:
 - Web Standards | W3C.
 
 Resumo do tema
-As fontes mostram que a web moderna depende de padrões e documentação confiável para garantir interoperabilidade, acessibilidade e segurança [3]. O **HTML Standard** define a base estrutural das páginas web, enquanto o **W3C** estabelece padrões globais para manter consistência entre navegadores e plataformas [3]. Já a **MDN Web Docs** e a **W3Schools** funcionam como apoios práticos para aprendizado, com exemplos, tutoriais e explicações acessíveis [3].
+As fontes mostram que a web moderna depende de padrões e documentação confiável para garantir interoperabilidade, acessibilidade e segurança . O HTML Standard define a base estrutural das páginas web, enquanto o W3C estabelece padrões globais para manter consistência entre navegadores e plataformas. Já a MDN Web Docs e a W3Schools funcionam como apoios práticos para aprendizado, com exemplos, tutoriais e explicações acessíveis.
 
 Perguntas estratégicas
 Estas são boas perguntas para usar no NotebookLM:
