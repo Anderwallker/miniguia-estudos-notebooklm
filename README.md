@@ -44,7 +44,7 @@ Você pode registrar assim:
 - As melhores respostas surgiram quando as perguntas foram específicas, não genéricas.
 
 Conclusão
-O estudo dessas fontes mostra que aprender tecnologias web exige combinar documentação oficial, padrões e materiais didáticos práticos [3]. O NotebookLM ajuda a organizar esse aprendizado em um caderno temático, facilitando análise, comparação e síntese do conteúdo.
+O estudo dessas fontes mostra que aprender tecnologias web exige combinar documentação oficial, padrões e materiais didáticos práticos. O NotebookLM ajuda a organizar esse aprendizado em um caderno temático, facilitando análise, comparação e síntese do conteúdo.
 
 
 
